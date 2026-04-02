@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cafetería Aroma | Pedido</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="theme-aroma">
+
+  <header class="site-header">
+    <div class="shell">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">A</span>
+        <div>
+          <h1>Cafetería Aroma</h1>
+          <p class="brand-subtitle">Haz tu pedido en línea</p>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="index.html" class="nav-link">Inicio</a>
+        <a href="menu.html" class="nav-link">Menú</a>
+        <a href="contacto.html" class="nav-link">Contacto</a>
+        <a href="pedido.html" class="nav-link nav-cta active">Pedido</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero page-hero-order">
+      <div class="shell page-hero-grid">
+        <div class="page-hero-main">
+          <p class="eyebrow">Pedido digital</p>
+          <h2>Formulario de pedido</h2>
+          <p class="page-hero-text">
+            Completa tus datos y arma tu pedido. Los campos con * son obligatorios.
+          </p>
+        </div>
+
+        <div class="page-hero-sidecard">
+          <span class="mini-badge">Pedido rápido</span>
+          <h3>Experiencia simple y clara</h3>
+          <p>
+            Elige tu bebida, personaliza extras y envía tu pedido en pocos pasos.
+          </p>
+
+          <div class="sidecard-points">
+            <span>Validación inmediata</span>
+            <span>Diseño responsive</span>
+            <span>Interfaz moderna</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="order-layout">
+      <div class="shell order-grid">
+
+        <aside class="order-info-card">
+          <p class="eyebrow">Antes de enviar</p>
+          <h3>Revisa tu pedido</h3>
+          <ul class="order-checklist">
+            <li>Verifica nombre y correo.</li>
+            <li>Usa un teléfono válido.</li>
+            <li>Si pides más de 10 unidades, añade comentarios.</li>
+            <li>Si eliges domicilio, completa la dirección.</li>
+          </ul>
+        </aside>
+
+        <form action="#" method="get" class="form-pedido">
+          <fieldset>
+            <legend>Datos del cliente</legend>
+
+            <div class="field-grid">
+              <div class="field">
+                <label for="nombre">Nombre completo *</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Ej: Ana Pérez" required>
+              </div>
+
+              <div class="field">
+                <label for="correo">Correo electrónico *</label>
+                <input type="email" id="correo" name="correo" placeholder="ana@correo.com" required>
+              </div>
+
+              <div class="field">
+                <label for="telefono">Teléfono *</label>
+                <input
+                  type="tel"
+                  id="telefono"
+                  name="telefono"
+                  placeholder="Ej: 71234567"
+                  pattern="[0-9]{8,}"
+                  title="Solo números, mínimo 8 dígitos"
+                  required
+                >
+              </div>
+
+              <div class="field">
+                <label for="fecha">Fecha de recogida *</label>
+                <input type="date" id="fecha" name="fecha" required>
+              </div>
+
+              <div class="field">
+                <label for="hora">Hora de recogida *</label>
+                <input type="time" id="hora" name="hora" required>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Detalle del pedido</legend>
+
+            <div class="field-grid">
+              <div class="field">
+                <label for="bebida">Bebida *</label>
+                <select id="bebida" name="bebida" required>
+                  <option value="">-- Selecciona una bebida --</option>
+                  <option value="cafe_americano">Café Americano</option>
+                  <option value="capuccino_especial">Capuccino Especial</option>
+                  <option value="latte_vainilla">Latte con Vainilla</option>
+                  <option value="frappe_cafe">Frappé de Café</option>
+                  <option value="limonada_menta">Limonada con Menta</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="postre">Postre</label>
+                <select id="postre" name="postre">
+                  <option value="">-- Selecciona un postre --</option>
+                  <option value="brownie_casero">Brownie Casero</option>
+                  <option value="croissant_mantequilla">Croissant de Mantequilla</option>
+                  <option value="cheesecake">Cheesecake</option>
+                </select>
+              </div>
+
+              <div class="field field-full">
+                <span class="field-title">Tamaño *</span>
+                <div class="choice-group">
+                  <label class="choice-pill">
+                    <input type="radio" name="tamano" value="pequeno" required>
+                    <span>Pequeño</span>
+                  </label>
+
+                  <label class="choice-pill">
+                    <input type="radio" name="tamano" value="mediano">
+                    <span>Mediano</span>
+                  </label>
+
+                  <label class="choice-pill">
+                    <input type="radio" name="tamano" value="grande">
+                    <span>Grande</span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="cantidad">Cantidad *</label>
+                <input type="number" id="cantidad" name="cantidad" min="1" max="20" value="1" required>
+              </div>
+
+              <div class="field field-full">
+                <span class="field-title">Extras</span>
+                <div class="choice-group">
+                  <label class="choice-pill">
+                    <input type="checkbox" name="extras" value="leche_vegetal">
+                    <span>Leche vegetal</span>
+                  </label>
+
+                  <label class="choice-pill">
+                    <input type="checkbox" name="extras" value="extra_shot">
+                    <span>Extra shot</span>
+                  </label>
+
+                  <label class="choice-pill">
+                    <input type="checkbox" name="extras" value="sin_azucar">
+                    <span>Sin azúcar</span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="field field-full">
+                <label for="comentarios">Indicaciones / Comentarios</label>
+                <textarea id="comentarios" name="comentarios" rows="5" placeholder="Ej: Sin canela, entregar en vaso térmico..."></textarea>
+                <p class="helper-text">Si el pedido es mayor a 10, debes escribir comentarios antes de enviar.</p>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Entrega</legend>
+
+            <div class="field-grid">
+              <div class="field field-full">
+                <span class="field-title">Modalidad *</span>
+                <div class="choice-group">
+                  <label class="choice-pill">
+                    <input type="radio" name="entrega" value="retiro_tienda" required>
+                    <span>Retiro en tienda</span>
+                  </label>
+
+                  <label class="choice-pill">
+                    <input type="radio" name="entrega" value="entrega_domicilio">
+                    <span>Entrega a domicilio</span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="field field-full">
+                <label for="direccion">Dirección (si es domicilio)</label>
+                <input type="text" id="direccion" name="direccion" placeholder="Calle, número, referencia">
+              </div>
+            </div>
+          </fieldset>
+
+          <input type="hidden" name="sucursal" value="central">
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primario">Enviar pedido</button>
+            <button type="reset" class="btn btn-secundario">Limpiar</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p>&copy; 2025 Cafetería Aroma - Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

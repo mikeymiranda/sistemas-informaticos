@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cafetería Aroma | Inicio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Playfair+Display:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body class="theme-aroma">
+    <header class="site-header">
+      <div class="shell">
+        <a href="index.html" class="brand">
+          <span class="brand-mark">A</span>
+          <div>
+            <h1 id="principal">Cafetería Aroma</h1>
+            <p class="brand-subtitle">Coffee · Desserts · Calm moments</p>
+          </div>
+        </a>
+
+        <nav class="main-nav" aria-label="Navegación principal">
+          <a href="index.html" class="nav-link active">Inicio</a>
+          <a href="menu.html" class="nav-link">Menú</a>
+          <a href="contacto.html" class="nav-link">Contacto</a>
+          <a href="pedido.html" class="nav-link nav-cta">Pedido</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero hero-split">
+        <div class="shell hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Especialidad • Experiencia • Diseño</p>
+            <h2>Bienvenidos a una cafetería con estilo propio</h2>
+            <p class="hero-text">
+              Descubre bebidas cálidas, postres artesanales y un espacio pensado
+              para disfrutar con calma. Haz tu pedido en línea y vive una
+              experiencia cómoda, clara y moderna.
+            </p>
+
+            <div class="hero-actions">
+              <a href="menu.html" class="btn btn-secundario">Ver menú</a>
+              <a href="pedido.html" class="btn btn-primario">Pedir ahora</a>
+            </div>
+          </div>
+
+          <div class="hero-card">
+            <div class="floating-card">
+              <p class="card-kicker">Selección destacada</p>
+              <h3>Latte Vainilla Signature</h3>
+              <p>Espuma cremosa, vainilla suave y presentación premium.</p>
+              <span class="price-tag">Bs. 18</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="featured-section">
+        <div class="shell">
+          <div class="section-heading">
+            <p class="eyebrow">Favoritos</p>
+            <h2>Nuestros destacados</h2>
+          </div>
+
+          <div class="card-grid">
+            <article class="feature-card">
+              <span class="feature-number">01</span>
+              <h3>Café Americano</h3>
+              <p>Fuerte, limpio y perfecto para comenzar el día.</p>
+            </article>
+
+            <article class="feature-card">
+              <span class="feature-number">02</span>
+              <h3>Capuccino Especial</h3>
+              <p>Balance ideal entre intensidad, leche y espuma.</p>
+            </article>
+
+            <article class="feature-card">
+              <span class="feature-number">03</span>
+              <h3>Cheesecake</h3>
+              <p>Postre suave y elegante para acompañar tu bebida favorita.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="promo-strip">
+        <div class="shell promo-strip-inner">
+          <div>
+            <p class="eyebrow">Promoción</p>
+            <h2>Viernes de Aroma</h2>
+          </div>
+          <p class="promo">2x1 en café americano los viernes.</p>
+        </div>
+      </section>
+
+      <section class="subscribe-section">
+        <div class="shell subscribe-wrap">
+          <div class="subscribe-copy">
+            <p class="eyebrow">Comunidad Aroma</p>
+            <h2>Suscríbete a nuestras novedades</h2>
+            <p>
+              Recibe promociones, lanzamientos de temporada y novedades del
+              menú.
+            </p>
+          </div>
+
+          <form action="#" method="get" class="subscribe-form">
+            <div class="field">
+              <label for="nombreSuscriptor">Nombre *</label>
+              <input
+                type="text"
+                id="nombreSuscriptor"
+                name="nombre"
+                placeholder="Tu nombre"
+                required
+              />
+            </div>
+
+            <div class="field">
+              <label for="correoSuscriptor">Correo electrónico *</label>
+              <input
+                type="email"
+                id="correoSuscriptor"
+                name="correo"
+                placeholder="correo@gmail.com"
+                required
+              />
+            </div>
+
+            <button type="submit" class="btn btn-primario">Suscribirme</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <p>&copy; 2025 Cafetería Aroma - Todos los derechos reservados.</p>
+      </div>
+    </footer>
+  </body>
+</html>
